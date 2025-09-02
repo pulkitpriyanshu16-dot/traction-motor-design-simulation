@@ -1,0 +1,6 @@
+slots: 48
+poles: 8
+fill_factor: 0.45
+turns_per_tooth: 12
+wire_diameter_mm: 1.2
+phase_current_rms_A: 150

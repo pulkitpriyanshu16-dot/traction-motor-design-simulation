@@ -1,0 +1,13 @@
+import os, pandas as pd, matplotlib.pyplot as plt
+root = os.path.dirname(os.path.dirname(__file__))
+df = pd.read_csv(os.path.join(root, "data/processed/rotor_stress.csv"))
+os.makedirs(os.path.join(root, "results/figures"), exist_ok=True)
+plt.figure()
+plt.plot(df["rpm"], df["von_mises_stress_MPa"])
+plt.title("Rotor Von Mises Stress vs RPM")
+plt.xlabel("Speed (RPM)")
+plt.ylabel("Stress (MPa)")
+plt.grid(True, linestyle="--", linewidth=0.5)
+plt.tight_layout()
+plt.savefig(os.path.join(root, "results/figures/rotor_stress.png"), dpi=180)
+print("Saved rotor_stress.png")

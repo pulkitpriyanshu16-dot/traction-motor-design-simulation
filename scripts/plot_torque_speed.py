@@ -1,0 +1,13 @@
+import os, pandas as pd, matplotlib.pyplot as plt
+root = os.path.dirname(os.path.dirname(__file__))
+df = pd.read_csv(os.path.join(root, "data/processed/torque_speed_curve.csv"))
+os.makedirs(os.path.join(root, "results/figures"), exist_ok=True)
+plt.figure()
+plt.plot(df["rpm"], df["torque_Nm"])
+plt.title("Torque vs Speed")
+plt.xlabel("Speed (RPM)")
+plt.ylabel("Torque (Nm)")
+plt.grid(True, which="both", linestyle="--", linewidth=0.5)
+plt.tight_layout()
+plt.savefig(os.path.join(root, "results/figures/torque_speed.png"), dpi=180)
+print("Saved torque_speed.png")

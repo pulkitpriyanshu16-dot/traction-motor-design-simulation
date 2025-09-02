@@ -1,0 +1,13 @@
+name: traction-motor
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - jupyter
+  - pip
+  - pip:
+      - pyyaml

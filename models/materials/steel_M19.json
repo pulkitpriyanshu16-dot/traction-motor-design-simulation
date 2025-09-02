@@ -1,0 +1,6 @@
+{
+  "name": "M19",
+  "density_kg_per_m3": 7650,
+  "Bmax_T": 1.6,
+  "loss_W_per_kg_at_1_5T_50Hz": 6.0
+}
